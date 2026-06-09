@@ -23,6 +23,9 @@ npm install
 npm run dev
 ```
 
+## Snapshots : 
+My-React-Projects/my-project-1/Screenshot 2026-06-10 010300.png
+
 ## Author
 
 TEJASWINI DHANAWADE

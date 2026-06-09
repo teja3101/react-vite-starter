@@ -24,7 +24,9 @@ npm run dev
 ```
 
 ## Snapshots : 
-My-React-Projects/my-project-1/Screenshot 2026-06-10 010300.png
+
+https://github.com/teja3101/react-vite-starter/blob/main/My-React-Projects/my-project-1/Screenshot%202026-06-10%20010300.png
+https://github.com/teja3101/react-vite-starter/blob/main/My-React-Projects/my-project-1/Screenshot%202026-06-10%20010332.png
 
 ## Author
 
